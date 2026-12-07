@@ -1,10 +1,14 @@
-# TAPAS - Temporal Analaysis of Patologies and Aging diseaseS
+# TAPAS - Temporal Analysis of Pathologies and Aging diseaseS
 
 <a target="_blank" href="https://cookiecutter-data-science.drivendata.org/">
     <img src="https://img.shields.io/badge/CCDS-Project%20template-328F97?logo=cookiecutter" />
 </a>
 
-This is the initial repo for the complexity72h
+Team repository from the **Complexity72h** hackathon. We studied how comorbidity networks (diseases that co-occur in the same patients) change across age groups, using public networks built from Austrian hospital records.
+
+This work was continued as **[diseases-in-temporal-comorbidity-networks](https://github.com/RogerGMarch/diseases-in-temporal-comorbidity-networks)**, which has the cleaned-up, reproducible pipeline.
+
+Team: @elmadervic, @Mattehub, @RogerGMarch, @giopal92, @YuriGardinazzi
 
 ## Project Organization
 
